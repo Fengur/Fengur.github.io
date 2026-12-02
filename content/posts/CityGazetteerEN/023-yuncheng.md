@@ -22,7 +22,7 @@ The Guandi Temple at Xiezhou is the largest Guandi temple in the world. The temp
 
 The Stork Tower rises seventy-three point nine meters and ranks among China's Four Great Towers. Most visitors recite the poem first and look at the tower after; the order is seldom reversed.
 
-Yuncheng's salt lake is one of the world's three great inland sodium-sulfate salt lakes, and the oldest salt lake in China. Its waters are vividly colored and so dense that a person floats on the surface and cannot sink. This pool of brine was once dearer than gold, and the authorities ringed it with checkpoints to collect tax.
+Yuncheng's salt lake is one of the world's three great inland sodium-sulfate salt lakes, and the oldest salt lake in China. Its waters are vividly colored and so dense that a person floats on the surface and cannot sink. This pool of brine was once dearer than gold, and the government offices ringed it with checkpoints to collect tax.
 
 The Yongle Palace was first built in the Yuan dynasty, more than seven hundred years ago. The figures in its paintings look older than the temple itself; their sashes have been floating on the air for centuries.
 
@@ -74,7 +74,7 @@ The jujubes redden, the apples come off the trees, the corn piles up before the 
 
 The moment dusk falls, the tricycles of Xiezhou's pack-up stalls pedal home, their bells trailing long in the air.
 
-In the days of the spring sacrifice at Xiezhou's Guandi Temple, the town is more crowded than at New Year. The drums are Jiangzhou drums, the gongs are shehuo gongs; once they strike up, feet keep time beneath their owners. Pilgrims come in from Shaanxi and Henan; a row of food stalls rises on the open ground before the temple, and the drum-and-gong troupes line up to vie with one another.
+In the days of the spring sacrifice at Xiezhou's Guandi Temple, the town is more crowded than at New Year. The drums are Jiangzhou drums, the gongs are shehuo (village festival parade) gongs; once they strike up, feet keep time beneath their owners. Pilgrims come in from Shaanxi and Henan; a row of food stalls rises on the open ground before the temple, and the drum-and-gong troupes line up to vie with one another.
 
 This god Lord Guan is the farthest-flung thing Yuncheng ever sent abroad. The two words loyalty and righteousness went out of Xiezhou and into the plaques of the guild halls, into the operas, into the rules of trade. Yuncheng people prize honor, hold to credit, treat others with sincerity, and win profit through trust. Come temple-fair time, the town's inns are booked out half a month ahead, and cars queue from the expressway exit to the temple gate. Wherever the Shanxi merchants went, the Shan–Shaan Guild Hall kept a statue of Lord Guan, and the incense burned from Yuncheng out to Guihua City and on to Hankou. Yuncheng people do not call Lord Guan by his name; they call him Guan Laoye — and saying it, they sound like kin.
 

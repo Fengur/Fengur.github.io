@@ -60,7 +60,7 @@ Shengli Oilfield is Dongying's old family store. Most of the campaign generation
 
 Mention food and Dongying people give four names first: hairy crabs, pan-fried buns, yaolurou (sauce-braised donkey meat), and knife fish.
 
-Lüju (a Shandong folk opera), paper cutting, straw plaiting — all of them grew up off the kang (heated brick beds) of farm households.
+Lüju (a Shandong folk opera), paper cutting, straw plaiting — all of them grew up off the kang (heated brick bed) of farm households.
 
 The Sunzi Culture Park stands at the edge of Guangrao town. The gray-brick gate tower is a later rebuild; the stele in the shrine is old, its carved characters worn half smooth. Study-tour children come batch after batch; the steps before the statue of Sun Wu are trodden bright.
 

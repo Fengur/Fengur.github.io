@@ -40,7 +40,7 @@ When cars from out of town come in numbers, the parking lot at the memorial hall
 
 A Siping morning begins with a round of smoked meat and flatbread. Smoked meat and flatbread, the meat fragrant and the bread crisp, with a bowl of hot soup on the side. This breakfast is not plated; the bread folds around the meat, and when you have finished there is a ring of grease around your mouth.
 
-Siping's crafts all grow out of daily living; they are not for display but for use. Work like paper-cutting and embroidery is mostly done by the women on the kang (a heated brick bed), and the window flowers they snip out and paste on the panes never repeat a pattern the whole year round.
+Siping's crafts all grow out of daily living; they are not for display but for use. Work like paper-cutting and embroidery is mostly done by the women on the kang (heated brick bed), and the window flowers they snip out and paste on the panes never repeat a pattern the whole year round.
 
 Shanmen is close to the city; you can get there by bike. On a fine day the wind is hard at the summit, and after standing a while you have to put on another layer.
 

@@ -26,7 +26,7 @@ Jinchang's buildings went up story by story over these past decades. In the earl
 
 A Jinchang morning starts with a bowl of dumplings. Thin-skinned, generously filled dumplings, with a side of sweet rice balls. Get that bowl down and the day's strength has somewhere to settle.
 
-First-time visitors habitually underestimate two things: how great the wind is, how dry the sky. The wind carries sand; it spatters against the face with a rustle, and the lenses need wiping several times a day. Hang out the washed clothes and in half a shichen (about an hour) they are dry through — stiff to the touch. The mine pits and the flower sea both have to be walked up to before they count; hearing people talk of them never brings it home.
+First-time visitors habitually underestimate two things: how great the wind is, how dry the sky. The wind carries sand; it spatters against the face with a rustle, and the lenses need wiping several times a day. Hang out the washed clothes and in half a shichen they are dry through — stiff to the touch. The mine pits and the flower sea both have to be walked up to before they count; hearing people talk of them never brings it home.
 
 Year by year more people come to see the mine pits, the old city, the flower sea. With more visitors, the little water stalls at the village entrance have grown by two.
 

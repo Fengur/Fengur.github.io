@@ -60,7 +60,7 @@ The meatball-soup stalls set up at this hour, and the smell of vinegar rises wit
 
 Once the river ice opens, the fishermen are back in their old spots. Around the Spring Equinox the Zhou Cypress of Jinci puts out another layer of green; old trees here come to bud half a beat behind everywhere else.
 
-On the days of the temple fair, a stage goes up on the open ground; the moment the gongs and drums sound, the stalls of sugar-blown figurines and pinwheels ring round with children. When the beigun and tiegun — the shoulder-pole and iron-pole rigs of the shehuo parade — come out, half the street stops moving.
+On the days of the temple fair, a stage goes up on the open ground; the moment the gongs and drums sound, the stalls of sugar-blown figurines and pinwheels ring round with children. When the beigun and tiegun — the shoulder-pole and iron-pole rigs of the shehuo (village festival parade) — come out, half the street stops moving.
 
 The bookshops have small fronts and hand-painted signs. Shelves run to the ceiling; the local history and literature are put on the low shelves, within arm's reach. Taiyuan's bookshops sell more than books — reading groups are scheduled at weekends, and the faces are mostly familiar. Taiyuan people don't judge a bookshop by its decor; they judge it by whether it has the book they want.
 

@@ -18,7 +18,7 @@ What manner of city is Tieling? Coal comes up from under the ground, laughter co
 
 Longshou Mountain (Dragon-Head Hill) is not tall, but it stands between the town and the north wind, and the houses at its foot are spared a good deal of the cold.
 
-Tieling's folk custom does not sit in display cases; it sits on the kang (a heated brick bed), on the snow, and in the beat of gongs and drums. These old things are worth no money, yet let one family hold an affair without the suona and the gongs and drums, and it would be quiet in a way that feels all wrong.
+Tieling's folk custom does not sit in display cases; it sits on the kang (heated brick bed), on the snow, and in the beat of gongs and drums. These old things are worth no money, yet let one family hold an affair without the suona and the gongs and drums, and it would be quiet in a way that feels all wrong.
 
 Tieling's food does not put on airs: one bite and you know what flour is flour and what meat is meat. However fancy the restaurants outside may be, Tieling people come back every so often for a huoshao (a small baked meat pastry) — that toasted fragrance cannot be baked anywhere else.
 
@@ -61,7 +61,6 @@ The old city wall is long gone. The academy and the old temple on the hill staye
 When the temple fair opens, people from every village around gather to one place. The gongs and drums sound, the stilt-walkers take the lead and the yangge (festive folk dance) troupe brings up the rear, and the whole street goes by in a churn of dust. Once the stilt-walkers have passed, the yangge dancers follow; when the gongs and drums rest, a ring of children closes around the sugar-painting stall.
 
 Tieling's coal industry is a pillar of this city. The Tiefa coalfield under Diaobingshan (Troop-Dispatching Mountain) was a page opened only later on: once the sign of the Tiefa Mining Bureau went up, northern Liaoning gained another trade that fed its people. Coal came out of the mine mouth and onto the railway cars and went south, and what came back in exchange was machinery, school fees, and food for the family. The mine shifts set the rhythm of the city's days and nights, one beat for decades.
-
 Tieling's agriculture is the city's other great pillar. Tieling is an important agricultural base of China: Kaiyuan rice, hazelnuts, Tieling huoshao — these farm and local products are Tieling's specialties. The harvest of the black soil does not boast: how much grain one mu (about one-fifteenth of a hectare) brings in is settled in the autumn reckoning. Farmers hold the soil in respect; tend the land well, and a family's confidence lies in the grain bin.
 
 Tieling's future brims with hope. The coal is still mined, the plays still sung, the days still lived — nothing has been set down. New buildings have gone up, and the old habits have not gone: when a family has an affair, big or small, half the street still comes to lend a hand.

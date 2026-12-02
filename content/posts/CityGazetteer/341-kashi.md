@@ -165,3 +165,7 @@ tags: [城市志]
 ![配图](https://images.unsplash.com/photo-1537531383496-af72ae5cd7a5?w=800&q=80)
 
 ![配图](https://images.unsplash.com/photo-1516738901171-8eb4fc13bd20?w=800&q=80)
+
+---
+
+**English version:** [Kashgar](/posts/citygazetteeren/341-kashi/)

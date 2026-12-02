@@ -28,7 +28,7 @@ This is when the farms cut their beans; the harvester goes through, and the stub
 
 In the early years, locals who went to college mostly went to Jixi University, later merged into the Heilongjiang Institute of Technology. Some graduates stayed and went into the factories; others headed south.
 
-Jixi's crafts mostly grow out of fishing, hunting, and the kang (a heated brick bed). The nets for winter fishing, the paper-cuttings on the windows, the embroidery on the pillow ends — all of it is handwork.
+Jixi's crafts mostly grow out of fishing, hunting, and the kang (heated brick bed). The nets for winter fishing, the paper-cuttings on the windows, the embroidery on the pillow ends — all of it is handwork.
 
 Out by the lake, sun umbrellas go up one by one; the popsicle seller lifts the lid of his box and white vapor curls out.
 

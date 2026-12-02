@@ -52,7 +52,7 @@ In the afternoon the sun slants into the lanes; on the sauce-crock stand the cro
 
 The sun sinks close against the western hills, and the light on the river pulls back a sliver at a time. People stroll the bank at this hour; the mountains on the far side darken first, and the lights on this side come on after.
 
-Winters in Yanbian are cold, but the rooms are fired warm, the kang (a heated brick bed) is hot, and the frost-flowers on the windows melt and form again.
+Winters in Yanbian are cold, but the rooms are fired warm, the kang (heated brick bed) is hot, and the frost-flowers on the windows melt and form again.
 
 What will become of Yanbian? No one can say for sure. Only one thing is certain: tomorrow morning the cold-noodle houses will open again, and the labaicai will be fished out of the crock again.
 
